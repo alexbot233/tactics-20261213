@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mossfall Tactics</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #141a14;
+      color: #e8f0df;
+      font-family: monospace;
+      min-height: 100%;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 12px;
+      box-sizing: border-box;
+    }
+    #wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    canvas {
+      display: block;
+      border: 2px solid #6f8a5b;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.45);
+      max-width: 100%;
+      height: auto;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      cursor: pointer;
+      outline: none;
+    }
+    #help {
+      max-width: 672px;
+      font-size: 12px;
+      color: #a8b79a;
+      text-align: center;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="672" height="620" tabindex="0" aria-label="Mossfall Tactics game board"></canvas>
+    <div id="help">Keyboard: Arrow keys/WASD move cursor · Enter/Space confirm · Esc cancel · Tab cycle units · E end turn · R restart. Mouse: click to select, move, and attack.</div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
