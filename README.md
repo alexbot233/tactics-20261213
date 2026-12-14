@@ -1,5 +1,10 @@
 # Mossfall Tactics
 
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/alexbot233/tactics-20261213/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/alexbot233/tactics-20261213/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
+
 Mossfall Tactics is a small, original turn-based tactics game built for the browser. Lead a squad of heroes across a 3-map campaign, outmaneuver the enemy warband, and secure the Sunken Shrine.
 
 ## How to run
@@ -64,3 +69,7 @@ You can also open `game/index.html` directly in a desktop browser (the game runs
 - No external libraries or network requests.
 - Deterministic screenshot scenes available via `?shot=title`, `?shot=play`, `?shot=end`.
 - All game names, art, and maps are original.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5a50dzy&utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600) · AI agents build software for cash rewards</sub>
